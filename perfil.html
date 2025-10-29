@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Conta - Portal de Empregos</title>
+</head>
+
+<body bgcolor="#f2f4f7" text="#162d48" link="#0056b3" vlink="#0056b3">
+
+    <table width="100%" bgcolor="#ffffff" cellspacing="0" cellpadding="15">
+        <tr>
+            <td>
+                <img src="https://placehold.co/50x50/ff735c/ffffff?text=PE" alt="Logo Portal de Empregos" align="left">
+                &nbsp;&nbsp;
+                <font face="Arial, sans-serif" size="+2">
+                    <strong><font color="#ff735c">Portal</font> de Empregos</strong>
+                </font>
+            </td>
+            <td align="right">
+                <font face="Arial, sans-serif" size="2">
+                    <a href="index.html">Buscar Vagas</a> |
+                    <a href="perfil.html"><strong>Meu Perfil</strong></a> |
+                    <a href="cadastro.html">Cadastre-se</a>
+                </font>
+            </td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <table width="75%" align="center" cellspacing="0" cellpadding="0">
+        <tr>
+            <td>
+                <font face="Arial, sans-serif">
+                    <center>
+                        <h2><font color="#162d48">Painel da Candidata: Ana Silva</font></h2>
+                        <p>Aqui você pode gerenciar suas informações e acompanhar suas candidaturas.</p>
+                    </center>
+                    <br>
+
+                    <table width="100%" bgcolor="#ffffff" border="1" bordercolor="#e0e0e0" cellpadding="20">
+                        <tr><td>
+                            <fieldset>
+                                <legend><strong>&#128100; Meu Perfil</strong></legend>
+                                <table width="100%" cellpadding="8">
+                                    <tr>
+                                        <td align="right" width="30%"><strong>Nome:</strong></td>
+                                        <td>Ana Silva Santos</td>
+                                    </tr>
+                                    <tr>
+                                        <td align="right"><strong>E-mail:</strong></td>
+                                        <td>ana.silva.santos@email.com</td>
+                                    </tr>
+                                     <tr>
+                                        <td align="right"><strong>Telefone:</strong></td>
+                                        <td>(71) 98877-6655</td>
+                                    </tr>
+                                    <tr>
+                                        <td align="right"><strong>Localização:</strong></td>
+                                        <td>Candeias, BA</td>
+                                    </tr>
+                                    <tr>
+                                        <td align="right"><strong>Currículo Anexado:</strong></td>
+                                        <td><a href="#">Curriculo_Ana_Silva.pdf</a></td>
+                                    </tr>
+                                </table>
+                            </fieldset>
+                        </td></tr>
+                    </table>
+                    <br>
+
+                    <table width="100%" bgcolor="#ffffff" border="1" bordercolor="#e0e0e0" cellpadding="20">
+                        <tr><td>
+                            <fieldset>
+                                <legend><strong>&#128188; Minhas Candidaturas</strong></legend>
+                                <table width="100%" cellpadding="10" cellspacing="1" bgcolor="#cccccc">
+                                    <tr bgcolor="#f2f4f7" align="center">
+                                        <th>Vaga</th>
+                                        <th>Empresa</th>
+                                        <th>Data</th>
+                                        <th>Status</th>
+                                    </tr>
+                                    <tr bgcolor="white">
+                                        <td><strong>UI/UX Designer Pleno</strong></td>
+                                        <td align="center">App Factory</td>
+                                        <td align="center">05/10/2025</td>
+                                        <td align="center"><font color="green"><strong>Visualizado</strong></font></td>
+                                    </tr>
+                                    <tr bgcolor="white">
+                                        <td><strong>Analista de Marketing Digital</strong></td>
+                                        <td align="center">Varejo Mais Brasil S.A.</td>
+                                        <td align="center">02/10/2025</td>
+                                        <td align="center"><font color="blue">Em análise</font></td>
+                                    </tr>
+                                    <tr bgcolor="white">
+                                        <td><strong>Gerente de Projetos de TI</strong></td>
+                                        <td align="center">Tech Inovações</td>
+                                        <td align="center">28/09/2025</td>
+                                        <td align="center"><font color="gray">Finalizado</font></td>
+                                    </tr>
+                                </table>
+                            </fieldset>
+                        </td></tr>
+                    </table>
+                    <br>
+
+                    <table width="100%" bgcolor="#ffffff" border="1" bordercolor="#e0e0e0" cellpadding="20">
+                        <tr><td>
+                            <fieldset>
+                                <legend><strong>&#9998; Editar Informações</strong></legend>
+                                <form name="edicaoPerfil" action="perfil_salvo.html" method="post">
+                                    <table width="100%" cellpadding="8">
+                                        <tr>
+                                            <td align="right" width="30%"><label for="nome">Nome Completo:</label></td>
+                                            <td><input type="text" id="nome" name="nome" size="50" value="Ana Silva Santos"></td>
+                                        </tr>
+                                         <tr>
+                                            <td align="right"><label for="email">E-mail:</label></td>
+                                            <td><input type="email" id="email" name="email" size="50" value="ana.silva.santos@email.com"></td>
+                                        </tr>
+                                        <tr>
+                                            <td align="right"><label for="telefone">Telefone:</label></td>
+                                            <td><input type="tel" id="telefone" name="telefone" size="50" value="(71) 98877-6655"></td>
+                                        </tr>
+                                        <tr>
+                                            <td align="right"><label for="cidade">Cidade / Estado:</label></td>
+                                            <td><input type="text" id="cidade" name="cidade" size="50" value="Candeias, BA"></td>
+                                        </tr>
+                                        <tr>
+                                            <td align="right"><label for="curriculo">Trocar Currículo:</label></td>
+                                            <td><input type="file" id="curriculo" name="curriculo"></td>
+                                        </tr>
+                                        <tr>
+                                            <td></td>
+                                            <td><br>
+                                                <table border="0" bgcolor="#ff735c" cellpadding="12" cellspacing="0">
+                                                    <tr><td align="center">
+                                                        <a href="javascript:document.edicaoPerfil.submit();" style="text-decoration:none;">
+                                                            <font color="white"><strong>Salvar Alterações</strong></font>
+                                                        </a>
+                                                    </td></tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </form>
+                            </fieldset>
+                        </td></tr>
+                    </table>
+
+                </font>
+            </td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <table width="100%" bgcolor="#e0e0e0" cellspacing="0" cellpadding="20">
+        <tr>
+            <td align="center">
+                <font face="Arial, sans-serif" size="-1">
+                    <a href="sobre.html">Sobre Nós</a> |
+                    <a href="contato.html">Contato</a> |
+                    <a href="termos.html">Termos de Serviço</a> |
+                    <a href="politica.html">Política de Privacidade</a>
+                    <br><br>
+                    &copy; 2025 Portal de Empregos - Todos os direitos reservados.
+                </font>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
